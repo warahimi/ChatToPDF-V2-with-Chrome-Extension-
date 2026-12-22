@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChatToPDF • Conversation exporter",
+  "short_name": "ChatToPDF",
+  "description": "Turn a ChatGPT conversation into a formatted PDF with SVG diagrams, code, tables, math and images.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "114",
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Convert chat to PDF or open ChatToPDF" },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["capture.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; object-src 'none'; style-src 'self' 'unsafe-inline'; img-src data: blob:; font-src 'self' data:; connect-src 'none'; base-uri 'none';"
+  }
+}

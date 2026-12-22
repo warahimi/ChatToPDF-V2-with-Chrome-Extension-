@@ -1,0 +1,20 @@
+ChatToPDF 2  |  Quick start for Chrome on Windows
+
+1. Extract the ZIP to your Desktop. Keep the extracted ChatToPDF folder.
+2. In Chrome, enter chrome://extensions in the address bar.
+3. Turn on Developer mode. Click Load unpacked.
+4. Select the extension folder inside ChatToPDF. It contains manifest.json.
+5. Refresh an open ChatGPT conversation. Wait for the last reply to finish.
+6. Click Convert chat to PDF, check your preview and click Download PDF.
+
+If the button is missing, use Chrome's Extensions menu and select ChatToPDF.
+To import a URL, click Chat link in the extension preview, paste your ChatGPT
+conversation link and choose Import from link. Use the Chrome profile where
+you can see that conversation. You don't have to share the chat publicly.
+
+Prefer to paste the chat? Double-click ChatToPDF.html, choose Import chat,
+paste the conversation and choose Preview chat. This file also runs offline.
+
+Check the first and last messages, diagrams and page breaks before saving.
+Keep Render diagrams on. Use Edit chat > Add image for a missing picture.
+See README.md for other options, limitations and developer instructions.

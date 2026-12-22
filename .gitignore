@@ -1,0 +1,7 @@
+node_modules/
+dist/
+ChatToPDF.html
+test-output/
+.DS_Store
+*.local
+extension/
